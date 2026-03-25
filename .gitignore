@@ -1,0 +1,13 @@
+# XAMPP / local env
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Database credentials — never commit real credentials
+config/db.php
